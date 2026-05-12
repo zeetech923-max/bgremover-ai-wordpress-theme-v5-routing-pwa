@@ -1,0 +1,1 @@
+# bgremover-ai-wordpress-theme-v5-routing-pwa
